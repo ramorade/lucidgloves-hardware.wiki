@@ -19,6 +19,9 @@
 **Q:** When will you start selling the gloves?  
 **A:** Right now Lucas is a student and does not have resources to mass produce and sell gloves, that's why he open sourced this project so anyone can have a glove by making it.
 
+**Q:** Can I invest?  
+**A:** Since Lucas is not planning to sell these anytime soon and is not a for-profit company, he's not taking actual investments. However, if you'd like to contribute, all donations on [Patreon](https://www.patreon.com/lucidvr) are appreciated!
+
 **Q:** I don't have a 3D printer!  
 **A:** You can buy parts from people in our discord or try one of the community designs that do not use printed parts. You can also use a 3D printing service.
 
