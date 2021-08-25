@@ -1,0 +1,1 @@
+***This guide is for users of an ESP32 board, and if not done before, is required to have the glove function.***
